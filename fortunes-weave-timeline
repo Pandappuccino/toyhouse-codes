@@ -1,0 +1,149 @@
+<!-- 
+    FORTUNE'S WEAVE STYLE TIMELINE PAGE
+    BY PANDAPPUCCINO
+    
+    == WHAT IS THIS? ==
+    I've been obsessed with Fortune's Weave and have been playing it just about every day since I got it for my birthday. So I decided to throw together a quick little code for a character timeline based on the one in the character information menu. I colorpicked everything from a slightly low-resolution screenshot of Tobias's page, so the colors may not be exactly 1:1, but I damn well tried.
+    
+    I also have the team banners saved on Github with this code for quick use. I don't have the one-off teams (like Gaia Brigade) there just yet, but I have the eight main teams plus the Promised One's Army. I might update to add the rest if people really want it.
+    
+    BANNER IMAGE CODES:
+    - Promised One's Army: https://github.com/Pandappuccino/toyhouse-codes/blob/main/img/Promised_One%2527s_Army_banner.webp
+    
+    - Ribeira Winds: https://github.com/Pandappuccino/toyhouse-codes/blob/main/img/Ribeira_Winds_banner.webp
+    - House Lamine: https://github.com/Pandappuccino/toyhouse-codes/blob/main/img/House_Lamine_banner.webp
+    - Megaira's Beacon: https://github.com/Pandappuccino/toyhouse-codes/blob/main/img/Megaira%2527s_Beacon_banner.webp
+    - Rose Tempest: https://github.com/Pandappuccino/toyhouse-codes/blob/main/img/Rose_Tempest_banner.webp
+    
+    - Bridal Party of the Pale Raven: https://github.com/Pandappuccino/toyhouse-codes/blob/main/img/Bride_Group_Banner.webp
+    - Fiery Mane: https://github.com/Pandappuccino/toyhouse-codes/blob/main/img/Fiery_Mane_banner.webp
+    - Linaria Dewdrops: https://github.com/Pandappuccino/toyhouse-codes/blob/main/img/Linaria_Dewdrops_banner.webp
+    - Tale of the Moon: https://github.com/Pandappuccino/toyhouse-codes/blob/main/img/Tale_of_the_Moon_banner.webp
+    
+    Have fun!
+    
+    == HOW DO I USE IT? ==
+    Just edit each section as needed!
+    
+    == WHAT'S THE CATCH? ==
+    Just keep my credit intact; that's all I ask.
+	
+-->
+
+<div class="container card w-100 mx-auto" style="font-family:'Georgia',serif; border: 3px double #5e5d52; border-radius: 0; color: #c0bfaa; background: #06181b">
+    <div class="card w-50 mx-auto pt-1 d-flex flex-row align-items-center justify-content-center" style="margin-top: -35px; border-radius: 40px 40px 0 0; corner-shape: bevel; border: 3px double #5e5d52; background: #06181b">
+        <h1 class="px-4 pt-2" style="text-shadow: 0px 0px 4px #c0bfaa">Character Name</h1> <h3 class="px-4 pt-2" style="color: #a7a89c; text-shadow: 0px 0px 4px #c0bfaa">Subtitle</h3>
+    </div>
+    
+    <div class="row w-100">
+        <div class="col-lg-4 col-sm-12" style="border-right: 1px solid #5e5d52;">
+            <img src="https://placehold.co/400" style="border: 1px solid #5e5d52; background: #233030" class="mx-auto my-2">
+            <h4 class="my-2 pb-1" style="border-bottom: 3px solid #7f8070">Basic Information</h4>
+            
+            <div class="d-flex flex-row flex-wrap justify-content-between mb-3">
+                <div class="d-flex flex-row justify-content-between p-1" style="width: 45%;border-bottom: 1px solid #5e5d52">
+                    <span>Birthday</span> <span>1/30</span>
+                </div>
+                <div class="d-flex flex-row justify-content-between p-1" style="width: 45%;border-bottom: 1px solid #5e5d52">
+                    <span>Age</span> <span>25</span>
+                </div>
+                <div class="d-flex flex-row justify-content-between p-1" style="width: 45%;border-bottom: 1px solid #5e5d52">
+                    <span>Height</span> <span>180 cm</span>
+                </div>
+            </div>
+            
+            <div class="row mb-3">
+                <div class="col-8">
+                    <h5 class="p-1" style="border-bottom: 3px solid #7f8070">Affiliation</h5>
+                    <span class="p-1" style="display:block; border-bottom: 1px solid #5e5d52">Megaira's Beacon</span>
+                </div>
+                
+                <div class="col-4">
+                    <img style="border: 1px solid #5e5d52; background: #233030" class="p-2" src="https://github.com/Pandappuccino/toyhouse-codes/blob/main/img/Megaira%2527s_Beacon_banner.webp?raw=true">
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-lg-8 col-sm-12">
+            <table class="table mx-auto my-2 w-100" style="font-size: 1.05em; color: #d7dbd3">
+                <tr style="background:#15282f">
+                    <td style="width: 100px; border: 1px solid #5e5d52">1449</td>
+                    <td style="border: 1px solid #5e5d52;">Entered the Heroic Games.</td>
+                </tr>
+                
+                <tr style="background:#233030">
+                    <td style="width: 100px; border: 1px solid #5e5d52">&nbsp;</td>
+                    <td style="border: 1px solid #5e5d52;"></td>
+                </tr>
+                
+                <tr style="background:#15282f">
+                    <td style="width: 100px; border: 1px solid #5e5d52">&nbsp;</td>
+                    <td style="border: 1px solid #5e5d52;"></td>
+                </tr>
+                
+                <tr style="background:#233030">
+                    <td style="width: 100px; border: 1px solid #5e5d52">&nbsp;</td>
+                    <td style="border: 1px solid #5e5d52;"></td>
+                </tr>
+                
+                <tr style="background:#15282f">
+                    <td style="width: 100px; border: 1px solid #5e5d52">&nbsp;</td>
+                    <td style="border: 1px solid #5e5d52;"></td>
+                </tr>
+                
+                <tr style="background:#233030">
+                    <td style="width: 100px; border: 1px solid #5e5d52">&nbsp;</td>
+                    <td style="border: 1px solid #5e5d52;"></td>
+                </tr>
+                
+                <tr style="background:#15282f">
+                    <td style="width: 100px; border: 1px solid #5e5d52">&nbsp;</td>
+                    <td style="border: 1px solid #5e5d52;"></td>
+                </tr>
+                
+                <tr style="background:#233030">
+                    <td style="width: 100px; border: 1px solid #5e5d52">&nbsp;</td>
+                    <td style="border: 1px solid #5e5d52;"></td>
+                </tr>
+                
+                <tr style="background:#15282f">
+                    <td style="width: 100px; border: 1px solid #5e5d52">&nbsp;</td>
+                    <td style="border: 1px solid #5e5d52;"></td>
+                </tr>
+                
+                <tr style="background:#233030">
+                    <td style="width: 100px; border: 1px solid #5e5d52">&nbsp;</td>
+                    <td style="border: 1px solid #5e5d52;"></td>
+                </tr>
+            </table>
+            
+            <div class="row mt-4">
+                <div class="col-6">
+                    <h5 style="border-bottom: 3px solid #5e5d52">Likes</h5>
+                    <span>Drinking, strong fighters</span>
+                    
+                    <h5 class="mt-3" style="border-bottom: 3px solid #5e5d52">Dislikes</h5>
+                    <span>Boredom</span>
+                </div>
+                
+                <div class="col-6">
+                    <h5 style="border-bottom: 3px solid #5e5d52">Interests</h5>
+                    <span>Training</span>
+                    
+                    <h5 class="mt-3" style="border-bottom: 3px solid #5e5d52">Close Allies</h5>
+                    <div class="d-flex flex-row flex-wrap">
+                        <img src="https://placehold.co/100x35" class="m-1" style="border: 1px solid #5e5d52">
+                        
+                        <img src="https://placehold.co/100x35" class="m-1" style="border: 1px solid #5e5d52">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- CREDIT, DO NOT REMOVE -->
+<div class="pt-3">
+	<p style="text-align:center;font-size:9px" class="text-secondary">---------- <a class="text-secondary" href="https://toyhou.se/43036721.code-14-fortunes-weave-timeline"><i>Code by Pandappuccino</i></a> ----------</p>
+</div>
